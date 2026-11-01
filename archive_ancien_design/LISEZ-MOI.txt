@@ -1,0 +1,4 @@
+Ancien design (bleu nuit / orange) : splash, présentation, inscription, vérification e-mail,
+permissions, choix du chien, accueil, itinéraire, guidage, arrivée + tests.
+Ces fichiers ne sont PAS compilés (hors du dossier lib). Utiles pour réutiliser plus tard
+l'inscription et la vérification e-mail (Supabase) avec le nouveau style.

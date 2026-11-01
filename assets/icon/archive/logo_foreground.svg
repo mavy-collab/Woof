@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Premier plan de l'icône adaptative : le logo sans son fond, réduit à 82 % pour tenir dans la zone
+       visible (66 % centraux) quand Android découpe l'icône en rond ou en carré arrondi. -->
+  <g transform="translate(512 498) scale(0.82) translate(-512 -512)">
+    <ellipse cx="512" cy="905" rx="110" ry="20" fill="#000000" opacity="0.5"/>
+    <path d="M512 900 C430 780 202 640 202 450 A310 310 0 0 1 822 450 C822 640 594 780 512 900 Z" fill="#C6F432"/>
+    <g stroke-linejoin="round">
+      <path d="M338 430 L360 268 Q366 248 384 258 L486 336 Z" fill="#E8813A" stroke="#E8813A" stroke-width="24"/>
+      <path d="M686 430 L664 268 Q658 248 640 258 L538 336 Z" fill="#E8813A" stroke="#E8813A" stroke-width="24"/>
+      <path d="M378 380 L388 300 L448 344 Z" fill="#FFF3E6" stroke="#FFF3E6" stroke-width="10"/>
+      <path d="M646 380 L636 300 L576 344 Z" fill="#FFF3E6" stroke="#FFF3E6" stroke-width="10"/>
+    </g>
+    <path d="M512 318 C620 318 690 380 690 470 C690 570 620 630 512 630 C404 630 334 570 334 470 C334 380 404 318 512 318 Z" fill="#E8813A"/>
+    <path d="M512 455 C590 455 640 500 640 552 C640 610 584 640 512 640 C440 640 384 610 384 552 C384 500 434 455 512 455 Z" fill="#FFF3E6"/>
+    <ellipse cx="438" cy="452" rx="20" ry="22" fill="#0E1116"/>
+    <ellipse cx="586" cy="452" rx="20" ry="22" fill="#0E1116"/>
+    <circle cx="444" cy="445" r="6" fill="#FFFFFF"/>
+    <circle cx="592" cy="445" r="6" fill="#FFFFFF"/>
+    <ellipse cx="430" cy="408" rx="16" ry="9" fill="#FFF3E6"/>
+    <ellipse cx="594" cy="408" rx="16" ry="9" fill="#FFF3E6"/>
+    <path d="M478 512 Q512 496 546 512 Q546 540 512 550 Q478 540 478 512 Z" fill="#0E1116"/>
+    <path d="M512 550 V568 M512 568 Q490 590 466 576 M512 568 Q534 590 558 576" stroke="#0E1116" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M492 584 Q512 580 532 584 L530 618 Q512 634 494 618 Z" fill="#FF6F7D"/>
+    <path d="M512 590 V614" stroke="#D9485A" stroke-width="5" stroke-linecap="round"/>
+    <path d="M396 652 Q512 700 628 652" stroke="#0E1116" stroke-width="26" fill="none" stroke-linecap="round"/>
+    <circle cx="512" cy="684" r="20" fill="#0E1116"/>
+    <circle cx="512" cy="684" r="9" fill="#C6F432"/>
+  </g>
+</svg>

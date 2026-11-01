@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fond du lancement natif : vert Wouf plein écran, sans image et sans flash blanc. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/wouf_deep" />
+</layer-list>

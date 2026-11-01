@@ -1,0 +1,18 @@
+Copyright (c) 2026 [À COMPLÉTER : VOTRE NOM OU VOTRE SOCIÉTÉ]. Tous droits réservés.
+
+Ce logiciel (code source, logo, dessins et textes de Woof) est la propriété
+exclusive du titulaire ci-dessus. Aucune partie ne peut être copiée, modifiée,
+distribuée, revendue ni utilisée, en tout ou en partie, sans son autorisation
+écrite préalable.
+
+Composants de tiers
+-------------------
+Cette application utilise des bibliothèques libres (Flutter et ses extensions)
+et des données de carte d'OpenStreetMap. Ils restent soumis à leurs propres
+licences, qui ne sont pas modifiées par la présente.
+
+- Données de carte : © contributeurs OpenStreetMap, licence ODbL
+  (https://www.openstreetmap.org/copyright).
+- Police DM Sans : licence SIL Open Font License 1.1.
+- Bibliothèques : licences MIT, BSD ou Apache 2.0, listées dans l'application
+  (écran « Licences ») et dans le fichier pubspec.lock.
