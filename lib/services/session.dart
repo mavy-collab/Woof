@@ -1,3 +1,4 @@
+import 'alerts.dart';
 import 'backend.dart';
 import 'chat_service.dart';
 import 'group_walks.dart';
@@ -42,4 +43,5 @@ Future<void> _forgetLocalData() async {
   await meetingLog.clear();
   groupWalks.clear();
   chats.clear();
+  await alerts.clear();
 }

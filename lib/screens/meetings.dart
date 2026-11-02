@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../services/alerts.dart';
 import '../services/chat_service.dart';
 import '../services/meeting_log.dart';
 import '../services/nearby_service.dart';
@@ -49,10 +50,22 @@ const _badgeIcons = {
 /// « Mes rencontres » : le carnet des chiens croisés, la semaine, la meute, les badges et le rayon de détection.
 /// Les abonnés Woof+ voient tout ; les autres voient leurs chiffres et leurs 3 dernières rencontres, le reste est
 /// aperçu en grisé et se débloque avec Woof+.
-class MeetingsScreen extends StatelessWidget {
+class MeetingsScreen extends StatefulWidget {
   const MeetingsScreen({super.key});
 
   static const freeVisible = 3;
+
+  @override
+  State<MeetingsScreen> createState() => _MeetingsScreenState();
+}
+
+class _MeetingsScreenState extends State<MeetingsScreen> {
+  @override
+  void initState() {
+    super.initState();
+    // Les os reçus sont sous les yeux de l'utilisateur : la bulle rouge les oublie (après l'affichage de l'écran).
+    WidgetsBinding.instance.addPostFrameCallback((_) => alerts.markBonesSeen());
+  }
 
   @override
   Widget build(BuildContext context) => Scaffold(

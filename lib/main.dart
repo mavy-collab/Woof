@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'screens/new_password.dart';
 import 'screens/splash.dart';
+import 'services/alerts.dart';
 import 'services/backend.dart';
 import 'services/chat_service.dart';
 import 'services/dog_choice.dart';
@@ -22,6 +23,7 @@ Future<void> main() async {
   try {
     await backend.init(); // session éventuelle restaurée depuis le téléphone
     await meetingLog.init(); // le carnet d'abord : le mode rencontre y écrit dès son démarrage
+    await alerts.init(); // la bulle rouge des notifications
     unawaited(meetingLog.sync()); // le rattrape avec celui du compte (sans attendre le réseau)
     unawaited(chats.refresh()); // messages non lus, pour le badge
     await planService.init(); // dernière offre connue : « Woof+ » s'affiche tout de suite, sans attendre le serveur

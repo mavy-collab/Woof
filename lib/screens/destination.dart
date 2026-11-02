@@ -11,6 +11,7 @@ import '../services/plan_service.dart';
 import '../state.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../widgets/count_badge.dart';
 import 'group_walks.dart';
 import 'itinerary.dart';
 import 'meetings.dart';
@@ -194,8 +195,10 @@ class _DestinationScreenState extends State<DestinationScreen> {
                     size: 42, bg: nearby.enabled ? C.lime : Colors.white, fg: C.green, onTap: _toggleMeet),
               ),
               const SizedBox(width: 8),
-              RoundIcon(Icons.menu_book_outlined,
-                  size: 42, fg: C.green, onTap: () => go(context, const MeetingsScreen())),
+              AlertBadge(
+                child: RoundIcon(Icons.menu_book_outlined,
+                    size: 42, fg: C.green, onTap: () => go(context, const MeetingsScreen())),
+              ),
               const SizedBox(width: 8),
               if (Config.videoEnabled) ...[
                 RoundIcon(Icons.video_library_outlined,
